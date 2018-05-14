@@ -1,0 +1,1 @@
+[`create-tree`](https://www.npmjs.com/package/create-tree) &mdash; specify folder structure decleratively
